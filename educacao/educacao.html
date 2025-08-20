@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoboStart - Futurista</title>
+    <link rel="stylesheet" href="educacao.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Barra de Navegação -->
+  <header>
+    <nav>
+      <div class="logo">RoboStart</div>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li>
+            <a href="#produtos">Produtos</a>
+            <ul class="dropdown">
+                <li><a href="../inicial/geral.html">Geral</a></li>
+                <li><a href="./educacao.html">Educação</a></li>
+                <li><a href="../teste/consumo.html">Pagina Teste</a></li>
+                <li><a href="#modernos">Modernos</a></li>
+            </ul>
+        </li>
+        <li><a href="../blog/blog.html">Blog</a></li>
+        <li><a href="#carrinho" id="cart-button">Carrinho</a></li>
+      </ul>
+    </nav>
+    <div class="section-title">
+        <div class="line-container">
+            <div class="neon-line"></div>
+            <h2>Todos os Produtos</h2>
+            <div class="neon-line"></div>
+        </div>
+    </div>
+</header>
+
+
+<section class="top-image-section">
+    <div class="top-image-content">
+        <img src="./imgeduca/bannerrobo.png" alt="Imagem Lateral" class="top-image">
+    </div>
+</section>
+
+
+<main>
+    <section class="products">
+        <div class="product-card">
+            <img src="./imgeduca/prod1.png" alt="Drone">
+            <h3>Cubo educacional</h3>
+            <p>Um robô de madeira 2WD amigável, acompanhado de um programador que introduz os fundamentos da programação de forma divertida. 
+                Com uma aventura emocionante e atividades práticas, seu pequeno poderá explorar o mundo da tecnologia enquanto brinca!</p>
+            <div class="preco">Preço: R$199,90</div>
+            <button class="carousel-button" onclick="addToCart('Cubo educacional', 199.90, 'prod1.png')">Adicionar ao Carrinho 🛒</button>
+        </div>
+
+        <div class="product-card">
+            <img src="../educacao/imgeduca/prod2.png" alt="Carrinho">
+            <h3>Kit estudante Arduino</h3>
+            <p>Este kit oferece acesso a 9 aulas online de 90 minutos e 2 grandes projetos, com instruções passo a passo para um início fácil. Inclui software de código aberto e códigos pré-escritos, 
+                ajudando as crianças a desenvolverem habilidades de resolução de problemas e pensamento crítico de forma divertida e interativa.</p>
+            <div class="preco">Preço: R$250,00</div>
+            <button class="carousel-button" onclick="addToCart('Kit estudante Arduino', 250, 'carrinho.png')">Adicionar ao Carrinho 🛒</button>
+        </div>
+
+        <div class="product-card">
+            <img src="./imgeduca/prod3.png" alt="Robô">
+            <h3>Kit Robótico Monkeynoid</h3>
+            <p>Capacite as crianças a criarem robôs motorizados com o Kit Robótico Cherry Tart. Com um brinquedo robô ativado por som, 
+                os pequenos poderão desenvolver habilidades essenciais em STEM (ciência, tecnologia, engenharia e matemática).
+                 Aprimore a interatividade de suas criações com o Cherry Core e desenvolva habilidades em criação de robôs,
+                 motricidade fina, mecânica, eletrônica, design e construção de forma divertida e educativa</p>
+            <div class="preco">Preço: R$350,00</div>
+            <button class="carousel-button" onclick="addToCart('Kit Robótico Monkeynoid', 350, './imgeduca/prod3.png')">Adicionar ao Carrinho 🛒</button>
+        </div>
+        <div class="product-card">
+            <img src="./imgeduca/prod5.png" alt="Aranha">
+            <h3>Luvas Mecânicas Somatosensoriais Sem Fio</h3>
+            <p>A Luva Mecânica Somatosensoriais Sem Fio Hiwonder é projetada para se ajustar ao tamanho da sua mão e é compatível
+                com o ambiente de desenvolvimento Arduino. Com uma bateria de lítio embutida, Bluetooth 4.0 e um sensor de aceleração giroscópica, 
+                ela funciona como um transmissor de sinal para robôs, revolucionando a forma como você interage com eles. 
+                Além disso, as deslumbrantes luzes LED tornam a operação à noite ainda mais emocionante!.</p>
+            <div class="preco">Preço: R$150,00</div>
+            <button class="carousel-button" onclick="addToCart('Luvas Mecânicas Somatosensoriais Sem Fio', 150, 'aranha.png')">Adicionar ao Carrinho 🛒</button>
+        </div>
+
+        <div class="product-card">
+            <img src="../image/produtos/braco.png" alt="Braço Robótico">
+            <h3>Kit Braço Robótico</h3>
+            <p>Construa um braço robótico programável.</p>
+            <div class="preco">Preço: R$400,00</div>
+            <button class="carousel-button" onclick="addToCart('Kit Braço Robótico', 400, '../image/produtos/braco.png')">Adicionar ao Carrinho 🛒</button>
+        </div>
+
+    </section>
+</main>
+
+<!-- Sidebar do Carrinho -->
+<div class="cart-overlay" id="cart-overlay"></div>
+<div class="cart-sidebar" id="cart-sidebar">
+    <button class="close-cart" id="close-cart">X</button>
+    <h2>Carrinho de Compras</h2>
+    <div id="cart-items"></div>
+    <div>Total: R$<span id="total-value">0.00</span></div>
+    <button id="checkout-btn">Finalizar Compra</button>
+</div>
+
+<footer>
+    <p>&copy; 2024 RoboStart. Todos os direitos reservados.</p>
+</footer>
+
+<script src="educacao.js"></script> 
+</body>
+</html>
